@@ -6,6 +6,7 @@
 #include <rtt/types/TypekitRepository.hpp>
 
 #include <boost/lexical_cast.hpp>
+#include <boost/numeric/conversion/cast.hpp>
 #include <rtt/OperationCaller.hpp>
 #include <lib_config/Bundle.hpp>
 #include <string>  
