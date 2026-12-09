@@ -1,4 +1,4 @@
-find_package( Boost COMPONENTS thread system filesystem regex)
+find_package( Boost COMPONENTS thread filesystem regex)
 find_package( Backward REQUIRED)
 rock_library(orocos_cpp
     SOURCES 
@@ -40,7 +40,6 @@ rock_library(orocos_cpp
         lib_config
         base-logging
     DEPS
-        Boost::system
         Boost::filesystem
         Boost::regex
         Boost::thread
